@@ -1,0 +1,157 @@
+.tetris-leaderboard {
+  width: 100%;
+}
+
+.leaderboard-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12rpx;
+  margin-bottom: 24rpx;
+}
+
+.leaderboard-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 80rpx;
+  border-radius: 16rpx;
+  background-color: #f3f4f6;
+}
+
+.dark-mode .leaderboard-tab {
+  background-color: #374151;
+}
+
+.leaderboard-tab-active {
+  background-color: #3b82f6;
+}
+
+.dark-mode .leaderboard-tab-active {
+  background-color: #3b82f6;
+}
+
+.leaderboard-tab-active .leaderboard-tab-text {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.leaderboard-tab-text {
+  font-size: 36rpx;
+  color: #6b7280;
+}
+
+.dark-mode .leaderboard-tab-text {
+  color: #9ca3af;
+}
+
+.leaderboard-table {
+  border: 2rpx solid #e5e7eb;
+  border-radius: 16rpx;
+  overflow: hidden;
+}
+
+.dark-mode .leaderboard-table {
+  border-color: #374151;
+}
+
+.leaderboard-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48rpx;
+}
+
+.leaderboard-empty-text {
+  font-size: 36rpx;
+  color: #9ca3af;
+}
+
+.dark-mode .leaderboard-empty-text {
+  color: #6b7280;
+}
+
+.leaderboard-row {
+  display: flex;
+  align-items: center;
+  padding: 20rpx 24rpx;
+  border-bottom: 2rpx solid #e5e7eb;
+}
+
+.dark-mode .leaderboard-row {
+  border-bottom-color: #374151;
+}
+
+.leaderboard-row:last-child {
+  border-bottom: none;
+}
+
+.leaderboard-header-row {
+  background-color: #f9fafb;
+}
+
+.dark-mode .leaderboard-header-row {
+  background-color: #374151;
+}
+
+.leaderboard-th {
+  flex: 1;
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.dark-mode .leaderboard-th {
+  color: #9ca3af;
+}
+
+.leaderboard-th-time {
+  flex: 1.5;
+}
+
+.leaderboard-td {
+  flex: 1;
+  font-size: 32rpx;
+  color: #374151;
+}
+
+.dark-mode .leaderboard-td {
+  color: #e5e7eb;
+}
+
+.leaderboard-td-score {
+  font-weight: 700;
+}
+
+.leaderboard-td-time {
+  flex: 1.5;
+  color: #9ca3af;
+  font-size: 28rpx;
+}
+
+.dark-mode .leaderboard-td-time {
+  color: #6b7280;
+}
+
+.rank-gold {
+  background-color: #fffbeb;
+}
+
+.dark-mode .rank-gold {
+  background-color: #451a03;
+}
+
+.rank-silver {
+  background-color: #f8fafc;
+}
+
+.dark-mode .rank-silver {
+  background-color: #0f172a;
+}
+
+.rank-bronze {
+  background-color: #fff7ed;
+}
+
+.dark-mode .rank-bronze {
+  background-color: #431407;
+}

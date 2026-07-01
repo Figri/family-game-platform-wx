@@ -1,0 +1,26 @@
+export default defineAppConfig({
+  pages: [
+    'pages/index/index',
+    'pages/settings/index',
+    'pages/gomoku/menu/index',
+    'pages/gomoku/game/index',
+    'pages/snake/menu/index',
+    'pages/snake/game/index',
+    'pages/tetris/menu/index',
+    'pages/tetris/game/index',
+    'pages/doudizhu/menu/index',
+    'pages/doudizhu/game/index',
+    'pages/mahjong/menu/index',
+    'pages/mahjong/game/index',
+    'pages/guandan/menu/index',
+    'pages/guandan/game/index',
+    'pages/tractor/menu/index',
+    'pages/tractor/game/index',
+  ],
+  window: {
+    backgroundTextStyle: 'light',
+    navigationBarTitleText: '家庭棋牌',
+    navigationBarBackgroundColor: '#16a34a',
+    navigationBarTextStyle: 'white',
+  },
+})

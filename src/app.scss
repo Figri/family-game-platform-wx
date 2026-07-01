@@ -1,0 +1,174 @@
+/* 全局基础样式 */
+page {
+  font-size: 36rpx;
+  line-height: 1.6;
+  color: #1f2937;
+  background-color: #f3f4f6;
+}
+
+/* 深色模式 */
+page.dark-mode {
+  color: #e5e7eb;
+  background-color: #111827;
+}
+
+page.dark-mode .text-primary {
+  color: #e5e7eb;
+}
+
+page.dark-mode .text-secondary {
+  color: #9ca3af;
+}
+
+page.dark-mode .bg-card {
+  background-color: #1f2937;
+}
+
+/* 老人模式 */
+.elderly-mode {
+  font-size: 48rpx !important;
+  line-height: 1.8 !important;
+}
+
+.elderly-mode .game-card {
+  min-height: 480rpx;
+}
+
+.elderly-mode .game-icon {
+  font-size: 96rpx;
+}
+
+.elderly-mode .game-title {
+  font-size: 52rpx;
+}
+
+.elderly-mode .game-desc {
+  font-size: 40rpx;
+}
+
+/* 减少动画 */
+.reduce-motion * {
+  transition: none !important;
+  animation: none !important;
+}
+
+/* 游戏卡片通用样式 */
+.game-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 24rpx;
+  padding: 32rpx;
+  min-height: 360rpx;
+  background-color: #ffffff;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+}
+
+.dark-mode .game-card {
+  background-color: #1f2937;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.3);
+}
+
+.game-icon {
+  font-size: 72rpx;
+  margin-bottom: 16rpx;
+}
+
+.game-title {
+  font-size: 40rpx;
+  font-weight: 700;
+  margin-bottom: 8rpx;
+}
+
+.game-desc {
+  font-size: 28rpx;
+  color: #6b7280;
+  text-align: center;
+}
+
+.dark-mode .game-desc {
+  color: #9ca3af;
+}
+
+.game-players {
+  font-size: 26rpx;
+  color: #9ca3af;
+  margin-top: 8rpx;
+}
+
+.dark-mode .game-players {
+  color: #6b7280;
+}
+
+/* 按钮通用样式 */
+.btn-primary {
+  background-color: #16a34a;
+  color: #ffffff;
+  border-radius: 16rpx;
+  padding: 24rpx 48rpx;
+  font-size: 36rpx;
+  font-weight: 600;
+  border: none;
+}
+
+.btn-primary::after {
+  border: none;
+}
+
+/* 设置项样式 */
+.setting-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32rpx;
+  background-color: #ffffff;
+  border-bottom: 2rpx solid #e5e7eb;
+}
+
+.dark-mode .setting-item {
+  background-color: #1f2937;
+  border-bottom-color: #374151;
+}
+
+.setting-label {
+  font-size: 36rpx;
+  color: #1f2937;
+}
+
+.dark-mode .setting-label {
+  color: #e5e7eb;
+}
+
+/* 头像选择网格 */
+.avatar-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24rpx;
+  padding: 24rpx;
+}
+
+.avatar-item {
+  width: 96rpx;
+  height: 96rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 56rpx;
+  border-radius: 16rpx;
+  background-color: #f3f4f6;
+  border: 4rpx solid transparent;
+}
+
+.dark-mode .avatar-item {
+  background-color: #374151;
+}
+
+.avatar-item.active {
+  border-color: #16a34a;
+  background-color: #dcfce7;
+}
+
+.dark-mode .avatar-item.active {
+  background-color: #14532d;
+}

@@ -1,0 +1,166 @@
+.doudizhu-menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32rpx;
+  background-color: #f3f4f6;
+  min-height: 100vh;
+  gap: 32rpx;
+}
+
+.menu-card {
+  width: 100%;
+  max-width: 640rpx;
+  background-color: #ffffff;
+  border-radius: 32rpx;
+  padding: 48rpx 32rpx;
+  box-shadow: 0 8rpx 32rpx rgba(0, 0, 0, 0.08);
+}
+
+.menu-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 48rpx;
+}
+
+.menu-icon {
+  font-size: 80rpx;
+  margin-bottom: 24rpx;
+  font-weight: bold;
+  color: #dc2626;
+}
+
+.menu-title {
+  font-size: 48rpx;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.menu-subtitle {
+  font-size: 28rpx;
+  color: #9ca3af;
+  margin-top: 12rpx;
+}
+
+.menu-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+}
+
+.menu-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 128rpx;
+  border-radius: 24rpx;
+  padding: 24rpx 32rpx;
+}
+
+.menu-btn-primary {
+  background-color: #16a34a;
+}
+
+.menu-btn-primary .menu-btn-text {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.menu-btn-ghost {
+  background-color: transparent;
+  min-height: 112rpx;
+}
+
+.menu-btn-ghost .menu-btn-text {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.menu-btn-text {
+  font-size: 40rpx;
+}
+
+/* Rules card */
+.rules-card {
+  width: 100%;
+  max-width: 640rpx;
+  background-color: #ffffff;
+  border-radius: 32rpx;
+  padding: 32rpx;
+  box-shadow: 0 8rpx 32rpx rgba(0, 0, 0, 0.08);
+}
+
+.rules-header {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24rpx;
+}
+
+.rules-title {
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.rules-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.rules-item {
+  font-size: 28rpx;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+/* Dark mode */
+.dark-mode .doudizhu-menu {
+  background-color: #111827;
+}
+
+.dark-mode .menu-card,
+.dark-mode .rules-card {
+  background-color: #1f2937;
+  box-shadow: 0 8rpx 32rpx rgba(0, 0, 0, 0.3);
+}
+
+.dark-mode .menu-title,
+.dark-mode .rules-title {
+  color: #e5e7eb;
+}
+
+.dark-mode .menu-subtitle,
+.dark-mode .rules-item {
+  color: #9ca3af;
+}
+
+.dark-mode .menu-btn-ghost .menu-btn-text {
+  color: #9ca3af;
+}
+
+/* Elderly mode */
+.elderly-mode .menu-title {
+  font-size: 56rpx;
+}
+
+.elderly-mode .menu-subtitle {
+  font-size: 36rpx;
+}
+
+.elderly-mode .menu-btn {
+  min-height: 160rpx;
+}
+
+.elderly-mode .menu-btn-text {
+  font-size: 48rpx;
+}
+
+.elderly-mode .rules-title {
+  font-size: 44rpx;
+}
+
+.elderly-mode .rules-item {
+  font-size: 36rpx;
+}

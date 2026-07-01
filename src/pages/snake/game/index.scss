@@ -1,0 +1,347 @@
+.snake-game {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 24rpx;
+  background-color: #f3f4f6;
+  gap: 24rpx;
+}
+
+.dark-mode .snake-game {
+  background-color: #111827;
+}
+
+/* Score bar */
+.score-bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  border-radius: 24rpx;
+  padding: 24rpx 32rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.06);
+  border: 2rpx solid #e5e7eb;
+}
+
+.dark-mode .score-bar {
+  background-color: #1f2937;
+  border-color: #374151;
+}
+
+.score-text {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.dark-mode .score-text {
+  color: #e5e7eb;
+}
+
+.score-row {
+  display: flex;
+  gap: 32rpx;
+}
+
+.score-p1 {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #16a34a;
+}
+
+.score-p2 {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.paused-text {
+  font-size: 36rpx;
+  color: #d97706;
+  font-weight: 600;
+}
+
+/* Canvas */
+.canvas-container {
+  position: relative;
+  width: 100%;
+  max-width: 700rpx;
+  aspect-ratio: 1 / 1;
+  border-radius: 24rpx;
+  overflow: hidden;
+  box-shadow: 0 8rpx 24rpx rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+}
+
+.dark-mode .canvas-container {
+  background-color: #1f2937;
+}
+
+.snake-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.canvas-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  gap: 24rpx;
+}
+
+.overlay-title {
+  font-size: 48rpx;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.overlay-subtitle {
+  font-size: 40rpx;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.overlay-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 112rpx;
+  padding: 24rpx 64rpx;
+  border-radius: 24rpx;
+}
+
+.overlay-btn.primary {
+  background-color: #16a34a;
+}
+
+.overlay-btn.ghost {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.overlay-btn-text {
+  font-size: 40rpx;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.overlay-btn.ghost .overlay-btn-text {
+  color: #374151;
+}
+
+/* Control bar */
+.control-bar {
+  width: 100%;
+  max-width: 700rpx;
+  display: flex;
+  gap: 20rpx;
+}
+
+.control-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 112rpx;
+  border-radius: 20rpx;
+  background-color: #ffffff;
+  border: 2rpx solid #e5e7eb;
+}
+
+.dark-mode .control-btn {
+  background-color: #1f2937;
+  border-color: #374151;
+}
+
+.control-btn-text {
+  font-size: 36rpx;
+  font-weight: 500;
+  color: #374151;
+}
+
+.dark-mode .control-btn-text {
+  color: #e5e7eb;
+}
+
+.control-btn-disabled {
+  opacity: 0.4;
+}
+
+/* Touch controls */
+.touch-controls {
+  width: 100%;
+  max-width: 700rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16rpx;
+}
+
+.dpad-grid {
+  display: grid;
+  grid-template-columns: 120rpx 120rpx 120rpx;
+  grid-template-rows: 120rpx 120rpx;
+  gap: 16rpx;
+}
+
+.dpad-duo {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 32rpx;
+}
+
+.dpad-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.dpad-label {
+  font-size: 36rpx;
+  font-weight: 600;
+}
+
+.dpad-label.p1 {
+  color: #16a34a;
+}
+
+.dpad-label.p2 {
+  color: #2563eb;
+}
+
+.dpad-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 20rpx;
+  background-color: #e5e7eb;
+}
+
+.dark-mode .dpad-btn {
+  background-color: #374151;
+}
+
+.dpad-btn.p1 {
+  background-color: #dcfce7;
+}
+
+.dark-mode .dpad-btn.p1 {
+  background-color: #14532d;
+}
+
+.dpad-btn.p2 {
+  background-color: #dbeafe;
+}
+
+.dark-mode .dpad-btn.p2 {
+  background-color: #1e3a8a;
+}
+
+.dpad-btn-text {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #374151;
+}
+
+.dark-mode .dpad-btn-text {
+  color: #e5e7eb;
+}
+
+.dpad-btn.p1 .dpad-btn-text {
+  color: #166534;
+}
+
+.dpad-btn.p2 .dpad-btn-text {
+  color: #1e40af;
+}
+
+/* Back button */
+.back-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 112rpx;
+  padding: 20rpx 48rpx;
+}
+
+.back-btn-text {
+  font-size: 36rpx;
+  color: #6b7280;
+}
+
+.dark-mode .back-btn-text {
+  color: #9ca3af;
+}
+
+/* Elderly mode */
+.elderly-mode .score-text,
+.elderly-mode .score-p1,
+.elderly-mode .score-p2 {
+  font-size: 52rpx;
+}
+
+.elderly-mode .paused-text {
+  font-size: 44rpx;
+}
+
+.elderly-mode .overlay-title {
+  font-size: 60rpx;
+}
+
+.elderly-mode .overlay-subtitle {
+  font-size: 52rpx;
+}
+
+.elderly-mode .overlay-btn {
+  min-height: 144rpx;
+  padding: 32rpx 80rpx;
+}
+
+.elderly-mode .overlay-btn-text {
+  font-size: 48rpx;
+}
+
+.elderly-mode .control-btn {
+  min-height: 144rpx;
+}
+
+.elderly-mode .control-btn-text {
+  font-size: 44rpx;
+}
+
+.elderly-mode .dpad-grid {
+  grid-template-columns: 144rpx 144rpx 144rpx;
+  grid-template-rows: 144rpx 144rpx;
+  gap: 20rpx;
+}
+
+.elderly-mode .dpad-btn {
+  width: 144rpx;
+  height: 144rpx;
+}
+
+.elderly-mode .dpad-btn-text {
+  font-size: 44rpx;
+}
+
+.elderly-mode .dpad-label {
+  font-size: 44rpx;
+}
+
+.elderly-mode .back-btn {
+  min-height: 144rpx;
+}
+
+.elderly-mode .back-btn-text {
+  font-size: 44rpx;
+}

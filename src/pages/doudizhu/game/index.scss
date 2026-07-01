@@ -1,0 +1,175 @@
+.doudizhu-game {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f3f4f6;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20rpx 24rpx;
+  background-color: #ffffff;
+  border-bottom: 2rpx solid #e5e7eb;
+}
+
+.back-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: 50%;
+  background-color: #f3f4f6;
+}
+
+/* Game main */
+.game-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 16rpx;
+  gap: 16rpx;
+  overflow: hidden;
+}
+
+/* Top players */
+.top-players {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+
+.play-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 160rpx;
+  padding: 0 16rpx;
+}
+
+/* Player hand area */
+.player-hand-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 0;
+  gap: 16rpx;
+}
+
+.hand-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 16rpx 8rpx;
+  gap: 0;
+}
+
+/* Action buttons */
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 24rpx;
+  padding: 16rpx 0 32rpx;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 180rpx;
+  min-height: 112rpx;
+  border-radius: 24rpx;
+  padding: 20rpx 40rpx;
+}
+
+.action-btn-primary {
+  background-color: #16a34a;
+}
+
+.action-btn-primary .action-btn-text {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.action-btn-outline {
+  background-color: #ffffff;
+  border: 4rpx solid #d1d5db;
+}
+
+.action-btn-outline .action-btn-text {
+  color: #374151;
+  font-weight: 600;
+}
+
+.action-btn-secondary {
+  background-color: #f3f4f6;
+  border: 4rpx solid #e5e7eb;
+}
+
+.action-btn-secondary .action-btn-text {
+  color: #374151;
+  font-weight: 600;
+}
+
+.action-btn-disabled {
+  opacity: 0.4;
+}
+
+.action-btn-text {
+  font-size: 36rpx;
+}
+
+/* Dark mode */
+.dark-mode .doudizhu-game {
+  background-color: #111827;
+}
+
+.dark-mode .header {
+  background-color: #1f2937;
+  border-color: #374151;
+}
+
+.dark-mode .back-btn {
+  background-color: #374151;
+}
+
+.dark-mode .action-btn-outline {
+  background-color: #1f2937;
+  border-color: #4b5563;
+}
+
+.dark-mode .action-btn-outline .action-btn-text {
+  color: #e5e7eb;
+}
+
+.dark-mode .action-btn-secondary {
+  background-color: #374151;
+  border-color: #4b5563;
+}
+
+.dark-mode .action-btn-secondary .action-btn-text {
+  color: #e5e7eb;
+}
+
+/* Elderly mode */
+.elderly-mode .action-btn {
+  min-height: 144rpx;
+  min-width: 220rpx;
+  padding: 24rpx 48rpx;
+}
+
+.elderly-mode .action-btn-text {
+  font-size: 44rpx;
+}
+
+.elderly-mode .back-btn {
+  width: 96rpx;
+  height: 96rpx;
+}

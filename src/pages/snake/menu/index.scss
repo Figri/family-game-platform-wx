@@ -1,0 +1,180 @@
+.snake-menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 32rpx;
+  background-color: #f3f4f6;
+  gap: 32rpx;
+}
+
+.dark-mode .snake-menu {
+  background-color: #111827;
+}
+
+.menu-card {
+  width: 100%;
+  max-width: 640rpx;
+  background-color: #ffffff;
+  border-radius: 32rpx;
+  padding: 48rpx 32rpx;
+  box-shadow: 0 8rpx 32rpx rgba(0, 0, 0, 0.08);
+}
+
+.dark-mode .menu-card {
+  background-color: #1f2937;
+  box-shadow: 0 8rpx 32rpx rgba(0, 0, 0, 0.3);
+}
+
+.menu-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 48rpx;
+}
+
+.menu-icon {
+  font-size: 96rpx;
+  margin-bottom: 24rpx;
+}
+
+.menu-title {
+  font-size: 48rpx;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.dark-mode .menu-title {
+  color: #e5e7eb;
+}
+
+.menu-highscore {
+  font-size: 36rpx;
+  color: #6b7280;
+  margin-top: 16rpx;
+}
+
+.dark-mode .menu-highscore {
+  color: #9ca3af;
+}
+
+.menu-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+}
+
+.menu-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16rpx;
+  min-height: 128rpx;
+  border-radius: 24rpx;
+  padding: 24rpx 32rpx;
+}
+
+.menu-btn-primary {
+  background-color: #16a34a;
+}
+
+.menu-btn-primary .menu-btn-text {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.menu-btn-outline {
+  background-color: transparent;
+  border: 4rpx solid #d1d5db;
+}
+
+.dark-mode .menu-btn-outline {
+  border-color: #4b5563;
+}
+
+.menu-btn-outline .menu-btn-text {
+  color: #374151;
+  font-weight: 600;
+}
+
+.dark-mode .menu-btn-outline .menu-btn-text {
+  color: #e5e7eb;
+}
+
+.menu-btn-ghost {
+  background-color: transparent;
+  min-height: 112rpx;
+}
+
+.menu-btn-ghost .menu-btn-text {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.dark-mode .menu-btn-ghost .menu-btn-text {
+  color: #9ca3af;
+}
+
+.menu-btn-icon {
+  font-size: 48rpx;
+}
+
+.menu-btn-text {
+  font-size: 40rpx;
+}
+
+/* Leaderboard card */
+.leaderboard-card {
+  width: 100%;
+  max-width: 640rpx;
+  background-color: #ffffff;
+  border-radius: 32rpx;
+  padding: 32rpx;
+  box-shadow: 0 8rpx 32rpx rgba(0, 0, 0, 0.08);
+}
+
+.dark-mode .leaderboard-card {
+  background-color: #1f2937;
+  box-shadow: 0 8rpx 32rpx rgba(0, 0, 0, 0.3);
+}
+
+.leaderboard-header {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24rpx;
+}
+
+.leaderboard-title {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.dark-mode .leaderboard-title {
+  color: #e5e7eb;
+}
+
+/* Elderly mode */
+.elderly-mode .menu-title {
+  font-size: 56rpx;
+}
+
+.elderly-mode .menu-highscore {
+  font-size: 40rpx;
+}
+
+.elderly-mode .menu-btn {
+  min-height: 160rpx;
+}
+
+.elderly-mode .menu-btn-text {
+  font-size: 48rpx;
+}
+
+.elderly-mode .menu-btn-icon {
+  font-size: 64rpx;
+}
+
+.elderly-mode .leaderboard-title {
+  font-size: 48rpx;
+}
